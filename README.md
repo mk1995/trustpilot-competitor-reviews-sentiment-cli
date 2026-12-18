@@ -23,9 +23,8 @@ export APIFY_TOKEN="your_apify_api_token"
 python scrape_trustpilot.py   --domains www.apify.com   --stars 1 2 3   --max-reviews 100   --out competitor_pain_reviews.csv
 ```
 
-### Hosted 1-Click Apify Tasks
-* [Monitor Competitor 1-3 Star Trustpilot Reviews](https://apify.com/devil_port369-owner/trustpilot-competitor-negative-reviews-monitor)
-* [Export Trustpilot Company Reviews & Sentiment to CSV](https://apify.com/devil_port369-owner/trustpilot-company-reviews-sentiment-export)
+### Run Hosted on Apify (No Code Required)
+* **[Trustpilot Reviews & Sentiment Scraper on Apify](https://apify.com/devil_port369-owner/trustpilot-reviews)** — Run directly in the cloud or connect via n8n, Zapier, Make, or Clay.
 
 ### Apify MCP Server Config
 
